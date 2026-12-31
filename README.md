@@ -1,5 +1,9 @@
 # AI Minigame Publishing Checklist Skill for Muse AI
 
+![Animated demo](demo.gif)
+
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 An AI minigame publishing checklist skill for Muse AI that prepares an original AI-assisted minigame for multi-platform publishing with QA and store assets.
 
 This AI minigame publishing checklist is for creators and builders who use Muse AI and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable AI minigame publishing checklist workflow instead of improvising each time.
